@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luna Accessories | Elegant Accessories Store</title>
+  <meta name="description" content="A clean responsive accessories store template for jewelry, bags, scarves, sunglasses, watches and more." />
+  <meta name="theme-color" content="#111111" />
+  <meta property="og:title" content="Luna Accessories" />
+  <meta property="og:description" content="Elegant accessories for everyday style." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#products">Skip to products</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Luna Accessories home">
+        <span class="brand-mark">L</span>
+        <span>Luna Accessories</span>
+      </a>
+
+      <button class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="#products">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="cart-button" type="button" data-open-cart aria-label="Open cart">
+        <span>Cart</span>
+        <strong data-cart-count>0</strong>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">New season accessories</p>
+          <h1>Small details. Big style.</h1>
+          <p class="hero-text">Discover polished jewelry, soft scarves, statement bags and everyday finishing touches made to upgrade every outfit.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#products">Shop the collection</a>
+            <a class="button button-light" href="#collections">Explore categories</a>
+          </div>
+          <dl class="hero-stats" aria-label="Store highlights">
+            <div><dt>24h</dt><dd>Fast replies</dd></div>
+            <div><dt>30+</dt><dd>Style picks</dd></div>
+            <div><dt>MAD</dt><dd>Local pricing</dd></div>
+          </dl>
+        </div>
+        <div class="hero-card" aria-label="Featured accessories collage">
+          <div class="floating-card card-one">✦ Minimal Rings</div>
+          <div class="floating-card card-two">👜 Soft Shoulder Bag</div>
+          <div class="product-orbit">
+            <span>⌚</span>
+            <span>🕶️</span>
+            <span>🧣</span>
+            <span>💍</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" aria-label="Shopping benefits">
+      <div class="container features-grid">
+        <article>
+          <span>🚚</span>
+          <h2>Delivery ready</h2>
+          <p>Add your delivery rules and city coverage in one place.</p>
+        </article>
+        <article>
+          <span>💬</span>
+          <h2>WhatsApp checkout</h2>
+          <p>Customers send their cart to you instantly. No backend required.</p>
+        </article>
+        <article>
+          <span>🛡️</span>
+          <h2>Static and fast</h2>
+          <p>Perfect for GitHub and Cloudflare Pages hosting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="collections" id="collections">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Browse by mood</p>
+          <h2>Shop collections</h2>
+        </div>
+        <div class="collection-grid" data-collection-grid></div>
+      </div>
+    </section>
+
+    <section class="shop" id="products">
+      <div class="container">
+        <div class="section-heading shop-heading">
+          <div>
+            <p class="eyebrow">Store catalog</p>
+            <h2>Featured accessories</h2>
+          </div>
+          <p class="muted" data-product-total>Loading products...</p>
+        </div>
+
+        <div class="filters" aria-label="Product filters">
+          <label>
+            <span>Search</span>
+            <input type="search" id="searchInput" placeholder="Search earrings, bags, scarf..." autocomplete="off" />
+          </label>
+          <label>
+            <span>Category</span>
+            <select id="categoryFilter"></select>
+          </label>
+          <label>
+            <span>Sort by</span>
+            <select id="sortFilter">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+              <option value="name">Name A-Z</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="product-grid" data-product-grid></div>
+        <p class="empty-state" data-empty-state hidden>No accessories match your search. Try another keyword or category.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About the shop</p>
+          <h2>Designed for a clean online boutique.</h2>
+        </div>
+        <div class="about-copy">
+          <p>This template is made for a small accessories business that wants to start selling quickly. You can change the product names, prices, descriptions and WhatsApp number in the code without needing a payment backend.</p>
+          <p>When you are ready for online card payments, you can upgrade later to Shopify, Stripe Checkout, Snipcart, or a custom backend.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" aria-label="Newsletter signup">
+      <div class="container newsletter-card">
+        <div>
+          <p class="eyebrow">Style notes</p>
+          <h2>Get new collection updates</h2>
+          <p>Connect this form later to Mailchimp, Brevo, ConvertKit, or another email platform.</p>
+        </div>
+        <form class="newsletter-form" data-newsletter-form>
+          <label class="sr-only" for="newsletterEmail">Email address</label>
+          <input id="newsletterEmail" type="email" placeholder="Your email address" required />
+          <button class="button button-dark" type="submit">Notify me</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Need help?</p>
+          <h2>Contact us</h2>
+          <p class="muted">Edit the contact details in <code>js/products.js</code> to match your real store.</p>
+        </div>
+        <div class="contact-card">
+          <a data-whatsapp-link href="#">WhatsApp</a>
+          <a data-email-link href="#">Email</a>
+          <a data-instagram-link href="#" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark">L</span>
+          <span>Luna Accessories</span>
+        </a>
+        <p>Elegant accessories for daily outfits and special moments.</p>
+      </div>
+      <div>
+        <h3>Shop</h3>
+        <a href="#products">All products</a>
+        <a href="#collections">Collections</a>
+        <a href="#contact">Order help</a>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <a data-instagram-link href="#" target="_blank" rel="noopener">Instagram</a>
+        <a data-whatsapp-link href="#">WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span data-year></span> Luna Accessories. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" data-cart-overlay hidden></div>
+  <aside class="cart-drawer" data-cart-drawer aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">Your cart</p>
+        <h2>Order summary</h2>
+      </div>
+      <button class="icon-button" type="button" data-close-cart aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" data-cart-items></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <strong data-cart-total>MAD 0</strong>
+      </div>
+      <p class="muted small">Delivery fees are confirmed after you send your order.</p>
+      <button class="button button-dark full" type="button" data-checkout>Checkout on WhatsApp</button>
+      <button class="button button-light full" type="button" data-clear-cart>Clear cart</button>
+    </div>
+  </aside>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
